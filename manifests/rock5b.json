@@ -1,0 +1,149 @@
+{
+  "config": {
+    "server": "llama.cpp/build/bin/llama-server",
+    "cpus": "4-6",
+    "threads": 3,
+    "ctx": 2048,
+    "n_probs": 200,
+    "max_moves": 100000,
+    "quants": [
+      "Q4_K_M",
+      "Q4_K_XL",
+      "Q4_K_S",
+      "IQ4_XS",
+      "Q4_0",
+      "Q3_K_L",
+      "Q3_K_M"
+    ],
+    "max_gb": 3.2,
+    "tracks": {
+      "preview": {
+        "games": 3,
+        "min_games": 3,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101
+      },
+      "raw": {
+        "games": 3,
+        "min_games": 3,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101
+      },
+      "think": {
+        "games": 1,
+        "min_games": 1,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101,
+        "obs": "preview",
+        "think_tokens": 256
+      },
+      "think_raw": {
+        "games": 1,
+        "min_games": 1,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101,
+        "obs": "raw",
+        "think_tokens": 256
+      }
+    },
+    "suite": {
+      "budgets": {
+        "direct": 0,
+        "low": 256
+      },
+      "budget_s": 1000000000,
+      "obs": [
+        "preview",
+        "raw"
+      ]
+    },
+    "long": {
+      "budgets": {
+        "long": 4096
+      },
+      "obs": [
+        "preview",
+        "raw"
+      ],
+      "ctx": 5120,
+      "budget_s": 1000000000
+    }
+  },
+  "models": [
+    {
+      "id": "qwen3.5-2b",
+      "hf": "Qwen/Qwen3.5-2B",
+      "name": "Qwen3.5 2B",
+      "gguf_repos": [
+        "unsloth/Qwen3.5-2B-GGUF",
+        "bartowski/Qwen_Qwen3.5-2B-GGUF"
+      ]
+    },
+    {
+      "id": "qwen3.5-4b",
+      "hf": "Qwen/Qwen3.5-4B",
+      "name": "Qwen3.5 4B",
+      "gguf_repos": [
+        "unsloth/Qwen3.5-4B-GGUF",
+        "bartowski/Qwen_Qwen3.5-4B-GGUF"
+      ]
+    },
+    {
+      "id": "qwen3-4b-2507",
+      "hf": "Qwen/Qwen3-4B-Instruct-2507",
+      "name": "Qwen3 4B Instruct 2507",
+      "gguf_repos": [
+        "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF"
+      ]
+    },
+    {
+      "id": "heretic-dsv4-4b",
+      "hf": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "name": "DeepSeek-V4-Pro Qwen3.5 4B heretic",
+      "gguf_repos": [
+        "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF"
+      ]
+    },
+    {
+      "id": "dr-tulu2-4b",
+      "hf": "allenai/DR-Tulu2-4B",
+      "name": "DR-Tulu2 4B",
+      "gguf_repos": []
+    },
+    {
+      "id": "lfm2.5-2.6b",
+      "hf": "LiquidAI/LFM2.5-2.6B",
+      "name": "LFM2.5 2.6B",
+      "gguf_repos": [
+        "LiquidAI/LFM2.5-2.6B-GGUF"
+      ]
+    },
+    {
+      "id": "phi4-mini",
+      "hf": "microsoft/Phi-4-mini-instruct",
+      "name": "Phi-4-mini instruct 3.8B",
+      "gguf_repos": [
+        "unsloth/Phi-4-mini-instruct-GGUF",
+        "bartowski/microsoft_Phi-4-mini-instruct-GGUF"
+      ]
+    },
+    {
+      "id": "r1-1.5b",
+      "hf": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+      "name": "DeepSeek-R1-Distill-Qwen 1.5B",
+      "gguf_repos": [
+        "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
+        "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF"
+      ],
+      "think": {
+        "open": "<think>\n",
+        "close": "</think>"
+      }
+    }
+  ]
+}

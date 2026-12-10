@@ -1,0 +1,220 @@
+{
+  "config": {
+    "server": "llama-main/build/bin/Release/llama-server.exe",
+    "threads": 0,
+    "ctx": 2048,
+    "n_probs": 200,
+    "max_moves": 100000,
+    "quants": [
+      "Q4_K_M",
+      "Q4_K_XL",
+      "Q4_K_S",
+      "IQ4_XS",
+      "Q4_0",
+      "Q3_K_L",
+      "Q3_K_M"
+    ],
+    "max_gb": 3.2,
+    "tracks": {
+      "preview": {
+        "games": 3,
+        "min_games": 3,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101
+      },
+      "raw": {
+        "games": 3,
+        "min_games": 3,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101
+      },
+      "think": {
+        "games": 1,
+        "min_games": 1,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101,
+        "obs": "preview",
+        "think_tokens": 256
+      },
+      "think_raw": {
+        "games": 1,
+        "min_games": 1,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101,
+        "obs": "raw",
+        "think_tokens": 256
+      }
+    },
+    "suite": {
+      "budgets": {
+        "direct": 0,
+        "low": 256
+      },
+      "budget_s": 1000000000,
+      "obs": [
+        "preview",
+        "raw"
+      ]
+    },
+    "long": {
+      "budgets": {
+        "long": 4096
+      },
+      "obs": [
+        "preview",
+        "raw"
+      ],
+      "ctx": 5120,
+      "budget_s": 1000000000
+    },
+    "cpus": "gpu"
+  },
+  "models": [
+    {
+      "id": "huginn-0125",
+      "hf": "tomg-group-umd/huginn-0125",
+      "name": "Huginn-0125 3.5B",
+      "backend": "huginn",
+      "repos": [
+        [
+          "tomg-group-umd/huginn-0125",
+          "bb6621b65e90b6a4b9b29ef88dc83866d450470c"
+        ]
+      ],
+      "max_ctx": 4096
+    },
+    {
+      "id": "matilda-platypus-5b",
+      "hf": "Maincode/Matilda-Platypus-5B-Base",
+      "name": "Matilda-Platypus 5B (base)",
+      "backend": "matilda",
+      "repos": [
+        [
+          "Maincode/Matilda-Platypus-5B-Base",
+          "7601f5d743f6ea6737ab06f47dea3844bfd3550d"
+        ],
+        [
+          "Qwen/Qwen3-8B-Base",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "loopie-6b",
+      "hf": "zitian-gao/Loopie-6B-A0.6B-preview",
+      "name": "Loopie 6B-A0.6B preview",
+      "backend": "loopie",
+      "repos": [
+        [
+          "zitian-gao/Loopie-6B-A0.6B-preview",
+          "5fd7647161dec494e37abe08b698cb13434b2c34"
+        ]
+      ]
+    },
+    {
+      "id": "dhir-5b-a1.7b",
+      "hf": "zenteiq-ai/Dhir-5B-A1.7B-GGUF",
+      "name": "Dhir 5B-A1.7B",
+      "gguf_repos": [
+        "zenteiq-ai/Dhir-5B-A1.7B-GGUF"
+      ],
+      "max_gb": 3.5,
+      "server": "llama-dhir/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "dory-4b",
+      "hf": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF",
+      "name": "Nemotron-Labs Dory 1.0 4B",
+      "gguf_repos": [
+        "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-GGUF"
+      ],
+      "quants": [
+        "q5_k_m"
+      ],
+      "max_gb": 3.8,
+      "server_args": [
+        "--override-kv",
+        "dory.num_loops=int:2"
+      ],
+      "server": "llama-dory/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "ah-mechanic-4b",
+      "hf": "ahtx/AH-Mechanic-1-4B",
+      "name": "AH-Mechanic-1 4B",
+      "gguf_repos": [
+        "ahtx/AH-Mechanic-1-4B-GGUF",
+        "ahtx/AH-Mechanic-1-4B"
+      ],
+      "server": "llama-main/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "lumi-4b",
+      "hf": "ceia-research/lumi-4b",
+      "name": "Lumi 4B",
+      "gguf_repos": [],
+      "server": "llama-main/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "spark-x2.6-4b",
+      "hf": "XHToken/Spark-X2.6-4B-GGUF",
+      "name": "Spark-X2.6 4B",
+      "gguf_repos": [
+        "XHToken/Spark-X2.6-4B-GGUF",
+        "mradermacher/Spark-X2.6-4B-i1-GGUF",
+        "mradermacher/Spark-X2.6-4B-GGUF"
+      ],
+      "server": "llama-main/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "spark-x2.6-4b-unc",
+      "hf": "electroglyph/Spark-X2.6-4B-uncensored",
+      "name": "Spark-X2.6 4B uncensored",
+      "gguf_repos": [
+        "mradermacher/Spark-X2.6-4B-uncensored-i1-GGUF",
+        "mradermacher/Spark-X2.6-4B-uncensored-GGUF"
+      ],
+      "server": "llama-main/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "nemotron-bolt-e4b",
+      "hf": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+      "name": "Nemotron 3.5 Bolt E4B",
+      "gguf_repos": [
+        "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF"
+      ],
+      "max_gb": 5.4,
+      "server": "llama-main/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "cellgemma-e4b",
+      "hf": "google/cellgemma-e4b",
+      "name": "CellGemma E4B",
+      "gguf_repos": [
+        "galinilin/cellgemma-e4b-GGUF"
+      ],
+      "max_gb": 7.2,
+      "server": "llama-main/build/bin/Release/llama-server.exe",
+      "quants": [
+        "Q6_K"
+      ]
+    },
+    {
+      "id": "ternary-bonsai-2.5-27b",
+      "hf": "prism-ml/Ternary-Bonsai-2.5-27B",
+      "name": "Ternary-Bonsai 2.5 27B",
+      "gguf_repos": [
+        "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+      ],
+      "quants": [
+        "Q2_0"
+      ],
+      "max_gb": 7.8,
+      "server": "llama-main/build/bin/Release/llama-server.exe"
+    }
+  ]
+}
