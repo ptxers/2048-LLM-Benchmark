@@ -1,0 +1,29 @@
+{
+ "model": "dhir-5b-a1.7b",
+ "track": "preview",
+ "seed": 107,
+ "moves": 285,
+ "score": 3748,
+ "max_tile": 256,
+ "won": false,
+ "truncated": null,
+ "final_board": [
+  256,
+  4,
+  16,
+  8,
+  16,
+  256,
+  8,
+  4,
+  2,
+  8,
+  16,
+  8,
+  16,
+  4,
+  2,
+  4
+ ],
+ "think_s": 120.9
+}

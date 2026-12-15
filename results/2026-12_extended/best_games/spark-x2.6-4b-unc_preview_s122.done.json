@@ -1,0 +1,29 @@
+{
+ "model": "spark-x2.6-4b-unc",
+ "track": "preview",
+ "seed": 122,
+ "moves": 497,
+ "score": 7188,
+ "max_tile": 512,
+ "won": false,
+ "truncated": null,
+ "final_board": [
+  4,
+  128,
+  4,
+  2,
+  512,
+  64,
+  16,
+  8,
+  256,
+  32,
+  8,
+  4,
+  32,
+  16,
+  4,
+  2
+ ],
+ "think_s": 908.8
+}

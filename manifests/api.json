@@ -1,0 +1,73 @@
+{
+  "config": {
+    "n_probs": 20,
+    "max_moves": 100000,
+    "tracks": {
+      "preview": {
+        "games": 3,
+        "min_games": 3,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101
+      },
+      "raw": {
+        "games": 3,
+        "min_games": 3,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101
+      },
+      "think": {
+        "games": 1,
+        "min_games": 1,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101,
+        "obs": "preview",
+        "think_tokens": 256
+      },
+      "think_raw": {
+        "games": 1,
+        "min_games": 1,
+        "budget_s": 1000000000,
+        "min_game_s": 1000000000,
+        "first_seed": 101,
+        "obs": "raw",
+        "think_tokens": 256
+      }
+    },
+    "suite": {
+      "budgets": {
+        "direct": 0,
+        "low": 256
+      },
+      "budget_s": 1000000000,
+      "obs": [
+        "preview",
+        "raw"
+      ]
+    },
+    "long": {
+      "budgets": {
+        "long": 4096
+      },
+      "obs": [
+        "preview",
+        "raw"
+      ],
+      "ctx": 5120,
+      "budget_s": 1000000000
+    },
+    "cpus": "gpu"
+  },
+  "models": [
+    {
+      "id": "digby-dart-1",
+      "name": "Digby Dart 1",
+      "provider": "Canada Quant Labs",
+      "api_model": "Digby-Dart-1",
+      "api_base": "https://api.cql.ca/v1",
+      "hf": ""
+    }
+  ]
+}

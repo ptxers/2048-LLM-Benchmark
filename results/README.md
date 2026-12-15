@@ -4,6 +4,7 @@ One folder per benchmark run, so results from different dates, machines or llama
 Each folder holds `results.csv`, `results.json` (same rows) and a `README.md` with the run's results snapshot and caveats.
 
 * [`2026-12_main/`](2026-12_main/README.md) - the original run: 20 models on a Radxa Rock 5B (CPU) and a Windows PC, plus 4 reference players.
+* [`2026-12_extended/`](2026-12_extended/README.md) - adds 6 more open models (26 in total), 30-seed re-runs of the top models, the hosted-API model Digby Dart 1, every finished game (`games.csv`), charts and the best-game logs.
 * `_template.csv` - an empty file with the exact column header, for people who fill in a file by hand.
 
 ## Adding your own results

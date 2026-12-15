@@ -1,0 +1,29 @@
+{
+ "model": "ternary-bonsai-2.5-27b",
+ "track": "preview",
+ "seed": 102,
+ "moves": 655,
+ "score": 11372,
+ "max_tile": 1024,
+ "won": false,
+ "truncated": null,
+ "final_board": [
+  1024,
+  16,
+  4,
+  2,
+  256,
+  4,
+  32,
+  16,
+  64,
+  16,
+  8,
+  4,
+  16,
+  8,
+  4,
+  2
+ ],
+ "think_s": 9051.5
+}

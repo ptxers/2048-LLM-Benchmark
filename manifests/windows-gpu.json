@@ -215,6 +215,62 @@
       ],
       "max_gb": 7.8,
       "server": "llama-main/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "inkling-2-mini",
+      "hf": "thinkingmachines/Inkling-2-Mini",
+      "name": "Inkling 2 Mini",
+      "gguf_repos": [
+        "unsloth/Inkling-2-Mini-GGUF"
+      ],
+      "quants": [
+        "UD-IQ2_XXS"
+      ],
+      "max_gb": 9.0,
+      "server": "llama-main/build/bin/Release/llama-server.exe",
+      "variants": {
+        "mainline": "Mainline_Support/Inkling-2-Mini-UD-IQ2_XXS.gguf_file"
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "hf": "Qwen/Qwen4-35B-A3B",
+      "name": "Qwen4 35B-A3B",
+      "gguf_repos": [
+        "unsloth/Qwen4-35B-A3B-GGUF"
+      ],
+      "quants": [
+        "UD-IQ2_XXS"
+      ],
+      "max_gb": 24.0,
+      "sharded": true,
+      "server": "llama-main/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "muse-glimmer-30b",
+      "hf": "meta-models/Muse-Glimmer-30B",
+      "name": "Muse Glimmer 30B",
+      "gguf_repos": [
+        "unsloth/Muse-Glimmer-30B-GGUF"
+      ],
+      "quants": [
+        "UD-IQ2_XXS"
+      ],
+      "max_gb": 11.0,
+      "server": "llama-main/build/bin/Release/llama-server.exe"
+    },
+    {
+      "id": "nemotron-cascade-14b",
+      "hf": "nvidia/Nemotron-Cascade-14B-Thinking",
+      "name": "Nemotron Cascade 14B Thinking (i1)",
+      "gguf_repos": [
+        "mradermacher/Nemotron-Cascade-14B-Thinking-i1-GGUF"
+      ],
+      "quants": [
+        "i1-Q4_K_M"
+      ],
+      "max_gb": 9.6,
+      "server": "llama-main/build/bin/Release/llama-server.exe"
     }
   ]
 }

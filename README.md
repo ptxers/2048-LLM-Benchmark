@@ -11,6 +11,7 @@ or a Windows PC with an NVIDIA GPU, and a new model is added with a few lines of
 * `analysis/summarize.py` - turns raw run output into the results table
 * `results/` - one folder per benchmark run, each with its data and a README holding the results snapshot (see [results/README.md](results/README.md))
 * `reference/baselines.json` - random / greedy / corner / expectimax players on the same seeds
+* `analysis/extended/` - charts and video code for the extended run (reads `results/2026-12_extended/games.csv`)
 
 ## How the benchmark works
 

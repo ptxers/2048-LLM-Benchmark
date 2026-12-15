@@ -144,6 +144,30 @@
         "open": "<think>\n",
         "close": "</think>"
       }
+    },
+    {
+      "id": "nanbeige4.3-3b",
+      "hf": "Nanbeige/Nanbeige4.3-3B",
+      "name": "Nanbeige4.3 3B",
+      "gguf_repos": [
+        "Nanbeige/Nanbeige4.3-3B-GGUF"
+      ],
+      "quants": [
+        "Q4_K_M"
+      ],
+      "max_gb": 3.2
+    },
+    {
+      "id": "lfm3-1.7b",
+      "hf": "LiquidAI/LFM3-1.7B",
+      "name": "LFM3 1.7B",
+      "gguf_repos": [
+        "LiquidAI/LFM3-1.7B-GGUF"
+      ],
+      "quants": [
+        "Q4_K_M"
+      ],
+      "max_gb": 1.5
     }
   ]
 }

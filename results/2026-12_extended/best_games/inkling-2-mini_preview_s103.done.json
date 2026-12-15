@@ -1,0 +1,29 @@
+{
+ "model": "inkling-2-mini",
+ "track": "preview",
+ "seed": 103,
+ "moves": 319,
+ "score": 3812,
+ "max_tile": 256,
+ "won": false,
+ "truncated": null,
+ "final_board": [
+  256,
+  128,
+  32,
+  2,
+  128,
+  32,
+  16,
+  8,
+  32,
+  16,
+  8,
+  4,
+  16,
+  8,
+  4,
+  2
+ ],
+ "think_s": 1766.7
+}

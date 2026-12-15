@@ -1,0 +1,29 @@
+{
+ "model": "qwen4-35b-a3b",
+ "track": "preview",
+ "seed": 113,
+ "moves": 1008,
+ "score": 16856,
+ "max_tile": 1024,
+ "won": false,
+ "truncated": null,
+ "final_board": [
+  256,
+  16,
+  4,
+  2,
+  1024,
+  128,
+  8,
+  4,
+  512,
+  64,
+  16,
+  8,
+  128,
+  32,
+  8,
+  4
+ ],
+ "think_s": 10475.6
+}
